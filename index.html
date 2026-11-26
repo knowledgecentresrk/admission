@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Indian Heights School | Admission Open Dec 1, 2026 (Session 2027-28)</title>
-  <meta name="description" content="Admission Open from December 1, 2026 for Session 2027-28 at The Indian Heights School, Dwarka. Few seats available — Book Now." />
+  <title>The Indian Heights School | Admissions Open for Session 2027-28</title>
+  <meta name="description" content="Admissions Open for Session 2027-28, Beginning December 1, 2026 at The Indian Heights School, Sector 23, Dwarka. Few seats available — Book Now." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --navy-950: #061021;
       --navy-900: #0b1b34;
       --navy-800: #13294b;
       --navy-700: #1e3d6e;
+      --maroon-700: #7a1c2e;
+      --maroon-600: #932338;
       --gold-500: #c9963b;
       --gold-400: #e5b864;
       --gold-300: #f7db9e;
-      --surface: rgba(255, 255, 255, 0.98);
+      --surface: #fffdf9;
       --text-main: #0f172a;
       --text-muted: #475569;
-      --border-soft: rgba(15, 23, 42, 0.09);
-      --shadow-card: 0 24px 60px rgba(4, 10, 24, 0.5);
+      --border-soft: rgba(15, 23, 42, 0.08);
+      --shadow-card: 0 24px 60px rgba(4, 10, 24, 0.52);
     }
 
     * {
@@ -40,8 +42,8 @@
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: var(--text-main);
       background:
-        radial-gradient(circle at 10% 10%, rgba(229, 184, 100, 0.22), transparent 38%),
-        radial-gradient(circle at 90% 88%, rgba(56, 189, 248, 0.16), transparent 42%),
+        radial-gradient(circle at 12% 10%, rgba(229, 184, 100, 0.24), transparent 38%),
+        radial-gradient(circle at 88% 88%, rgba(122, 28, 46, 0.25), transparent 44%),
         linear-gradient(155deg, var(--navy-950) 0%, var(--navy-800) 55%, var(--navy-900) 100%);
       display: flex;
       align-items: center;
@@ -54,11 +56,10 @@
       width: 100%;
       max-width: 480px;
       background: var(--surface);
-      border-radius: 26px;
-      padding: 22px 20px 20px;
+      border-radius: 28px;
+      padding: 20px 20px 18px;
       box-shadow: var(--shadow-card);
-      border: 1px solid rgba(255, 255, 255, 0.8);
-      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
       text-align: center;
       animation: fadeUp 0.5s ease-out both;
     }
@@ -80,8 +81,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding-bottom: 16px;
-      margin-bottom: 16px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
       border-bottom: 1px solid var(--border-soft);
     }
 
@@ -92,58 +93,63 @@
       background: #ffffff;
       padding: 6px 10px;
       border-radius: 14px;
-      border: 1px solid rgba(15, 23, 42, 0.07);
+      border: 1px solid rgba(15, 23, 42, 0.06);
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
     }
 
     .logo-wrap img {
       display: block;
-      height: 50px;
+      height: 46px;
       width: auto;
-      max-width: 150px;
+      max-width: 145px;
       object-fit: contain;
+    }
+
+    .logo-wrap--tihs img {
+      height: 56px;
+      max-width: 165px;
     }
 
     /* School Identity */
     h1 {
-      font-family: "Playfair Display", Georgia, serif;
-      font-size: 1.6rem;
-      font-weight: 700;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
       color: var(--navy-900);
-      letter-spacing: -0.01em;
-      margin-bottom: 10px;
+      letter-spacing: -0.02em;
       line-height: 1.2;
+      margin-bottom: 5px;
     }
 
-    .trust-strip {
+    .location-line {
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .trust-pill {
-      font-size: 0.78rem;
+      gap: 10px;
+      font-size: 0.84rem;
       font-weight: 600;
-      color: var(--navy-800);
-      background: rgba(19, 41, 75, 0.06);
-      border: 1px solid rgba(19, 41, 75, 0.12);
-      padding: 4px 11px;
-      border-radius: 999px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
     }
 
-    /* Promotional Hero Card */
+    .location-line::before,
+    .location-line::after {
+      content: "";
+      height: 1px;
+      width: 26px;
+      background: rgba(15, 23, 42, 0.18);
+    }
+
+    /* Promotional Admissions Hero Card */
     .promo-card {
       position: relative;
-      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+      background: linear-gradient(140deg, var(--navy-900) 0%, var(--navy-800) 58%, #261428 100%);
       color: #ffffff;
-      border-radius: 20px;
-      padding: 20px 18px;
-      margin-bottom: 20px;
-      box-shadow: 0 14px 28px rgba(11, 27, 52, 0.28);
-      border: 1.5px solid rgba(229, 184, 100, 0.6);
+      border-radius: 22px;
+      padding: 18px 18px 17px;
+      margin-bottom: 18px;
+      box-shadow: 0 14px 32px rgba(11, 27, 52, 0.3);
+      border: 1.5px solid rgba(229, 184, 100, 0.62);
       overflow: hidden;
     }
 
@@ -152,63 +158,102 @@
       position: absolute;
       top: -40px;
       right: -40px;
-      width: 130px;
-      height: 130px;
-      background: radial-gradient(circle, rgba(229, 184, 100, 0.28), transparent 70%);
+      width: 140px;
+      height: 140px;
+      background: radial-gradient(circle, rgba(229, 184, 100, 0.25), transparent 70%);
       pointer-events: none;
     }
 
     .urgency-pill {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      background: rgba(220, 38, 38, 0.24);
-      border: 1px solid rgba(248, 113, 113, 0.6);
+      gap: 6px;
+      background: rgba(147, 35, 56, 0.45);
+      border: 1px solid rgba(248, 113, 113, 0.55);
       color: #fee2e2;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      padding: 5px 12px;
+      padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .pulse-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: #f87171;
       animation: pulse 1.8s infinite;
     }
 
     @keyframes pulse {
-      0% {
-        box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.75);
-      }
-      70% {
-        box-shadow: 0 0 0 8px rgba(248, 113, 113, 0);
-      }
-      100% {
-        box-shadow: 0 0 0 0 rgba(248, 113, 113, 0);
-      }
+      0% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.75); }
+      70% { box-shadow: 0 0 0 7px rgba(248, 113, 113, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0); }
     }
 
-    .promo-title {
-      font-size: 1.28rem;
-      font-weight: 800;
-      line-height: 1.3;
-      margin-bottom: 8px;
+    .promo-headline {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: 0.01em;
+      background: linear-gradient(180deg, #ffffff 40%, #f7db9e 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.25));
+      margin-bottom: 10px;
     }
 
-    .promo-title span {
+    .session-ribbon {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--maroon-600), var(--maroon-700));
+      border: 1px solid rgba(247, 219, 158, 0.65);
       color: var(--gold-300);
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      padding: 4px 16px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     }
 
-    .promo-sub {
-      font-size: 0.88rem;
-      color: rgba(255, 255, 255, 0.88);
-      margin-bottom: 16px;
+    .date-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 11px;
+    }
+
+    .date-row svg {
+      color: var(--gold-300);
+      flex-shrink: 0;
+    }
+
+    .promo-quote {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.84rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 390px;
+      margin: 0 auto 14px;
+    }
+
+    .promo-quote strong {
+      color: var(--gold-300);
+      font-weight: 700;
     }
 
     .cta-btn {
@@ -223,11 +268,11 @@
       border-radius: 14px;
       background: linear-gradient(135deg, var(--gold-300) 0%, var(--gold-400) 50%, var(--gold-500) 100%);
       color: var(--navy-950);
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 800;
       text-decoration: none;
       letter-spacing: 0.01em;
-      box-shadow: 0 8px 20px rgba(201, 150, 59, 0.4);
+      box-shadow: 0 8px 20px rgba(201, 150, 59, 0.42);
       overflow: hidden;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
@@ -239,7 +284,7 @@
       left: -100%;
       width: 60%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
       animation: shimmer 3.2s infinite;
     }
 
@@ -264,18 +309,18 @@
 
     /* 2x2 Mobile-Friendly Link Grid */
     .section-label {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: #64748b;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .links-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 11px;
     }
 
     .link-tile {
@@ -286,9 +331,9 @@
       background: #ffffff;
       border: 1px solid var(--border-soft);
       border-radius: 16px;
-      min-height: 60px;
-      padding: 12px;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      min-height: 58px;
+      padding: 11px 12px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
       transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
       text-align: left;
       min-width: 0;
@@ -310,9 +355,9 @@
     }
 
     .icon-box {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
       display: grid;
       place-items: center;
       flex-shrink: 0;
@@ -320,8 +365,8 @@
     }
 
     .icon-box svg {
-      width: 21px;
-      height: 21px;
+      width: 20px;
+      height: 20px;
     }
 
     .icon-web { background: linear-gradient(135deg, #13294b, #2563eb); }
@@ -335,7 +380,7 @@
 
     .tile-title {
       display: block;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: var(--navy-900);
       line-height: 1.25;
@@ -343,7 +388,7 @@
 
     .tile-sub {
       display: block;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       white-space: nowrap;
       overflow: hidden;
@@ -351,10 +396,10 @@
     }
 
     .footer {
-      margin-top: 18px;
-      padding-top: 14px;
+      margin-top: 16px;
+      padding-top: 12px;
       border-top: 1px solid var(--border-soft);
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: #64748b;
     }
 
@@ -364,21 +409,26 @@
       }
 
       .container {
-        padding: 18px 14px 16px;
+        padding: 16px 14px 15px;
         border-radius: 22px;
       }
 
       .logo-wrap img {
-        height: 42px;
-        max-width: 125px;
+        height: 38px;
+        max-width: 120px;
+      }
+
+      .logo-wrap--tihs img {
+        height: 47px;
+        max-width: 138px;
       }
 
       h1 {
-        font-size: 1.42rem;
+        font-size: 1.38rem;
       }
 
-      .promo-title {
-        font-size: 1.15rem;
+      .promo-headline {
+        font-size: 1.75rem;
       }
 
       .link-tile {
@@ -387,8 +437,8 @@
       }
 
       .icon-box {
-        width: 38px;
-        height: 38px;
+        width: 36px;
+        height: 36px;
       }
 
       .tile-title {
@@ -396,7 +446,7 @@
       }
 
       .tile-sub {
-        font-size: 0.72rem;
+        font-size: 0.7rem;
       }
     }
   </style>
@@ -405,7 +455,7 @@
   <main class="container">
     <!-- Dual-Logo Header: TIHS Left, Cambridge Right -->
     <header class="logo-bar">
-      <div class="logo-wrap">
+      <div class="logo-wrap logo-wrap--tihs">
         <img src="./TIHS%20LOGO%20PNG.png" alt="The Indian Heights School Logo" />
       </div>
       <div class="logo-wrap">
@@ -414,12 +464,7 @@
     </header>
 
     <h1>The Indian Heights School</h1>
-
-    <div class="trust-strip" aria-label="School Highlights">
-      <span class="trust-pill">CBSE &amp; Cambridge</span>
-      <span class="trust-pill">Future-Ready Campus</span>
-      <span class="trust-pill">Dwarka, New Delhi</span>
-    </div>
+    <p class="location-line">Sector 23, Dwarka</p>
 
     <!-- Promotional Admissions Hero Card -->
     <section class="promo-card" aria-label="Admissions Announcement">
@@ -427,11 +472,21 @@
         <span class="pulse-dot" aria-hidden="true"></span>
         Few Seats Available
       </div>
-      <h2 class="promo-title">
-        Admission Open from <span>December 1, 2026</span> for <span>Session 2027-28</span>
-      </h2>
-      <p class="promo-sub">
-        Give your child a future-ready learning journey. Apply early!
+      <h2 class="promo-headline">Admissions Open</h2>
+      <div class="session-ribbon">for Session 2027&ndash;28</div>
+      <div>
+        <div class="date-row">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          <span>Beginning December 1, 2026</span>
+        </div>
+      </div>
+      <p class="promo-quote">
+        Give your child the gift of a future-ready education with our <strong>7H Philosophy</strong>, where curiosity is nurtured, potential is celebrated, and every learner is empowered to thrive.
       </p>
       <a class="cta-btn" href="https://theindianheightsschool.com/" target="_blank" rel="noopener noreferrer">
         Book Now &mdash; Reserve Your Seat
@@ -500,7 +555,7 @@
     </nav>
 
     <footer class="footer">
-      &copy; 2026 The Indian Heights School, Dwarka
+      &copy; 2026 The Indian Heights School, Sector 23, Dwarka
     </footer>
   </main>
 </body>
